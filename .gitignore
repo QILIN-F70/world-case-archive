@@ -1,0 +1,39 @@
+# Local secrets and user configuration
+.env
+.env.*
+!.env.example
+.envrc
+.npmrc
+.netrc
+.git-credentials
+.aws/
+.ssh/
+.codex/
+.agents/
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.bak
+*.tmp
+*~
+
+# Local dependencies, caches, logs and browser test output
+node_modules/
+__pycache__/
+.pytest_cache/
+.cache/
+*.log
+coverage/
+playwright-report/
+test-results/
+wca-preview.png
